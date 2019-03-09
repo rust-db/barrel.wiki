@@ -6,7 +6,7 @@ Some of these are rather large and they are in no particular order
 
 - [ ] Finish up `0.5.0` with better docs and recently merged PRs
 - [ ] Use `barrel` in a medium-sized web app, that uses `diesel.rs` as it's ORM to test this integration
-- [ ] Make `primary()` an explicit type that needs to be added to tables again (see [#1](https://github.com/spacekookie/barrel/issues/1#issuecomment-450967055))
+- [x] Make `primary()` an explicit type that needs to be added to tables again (see [#1](https://github.com/spacekookie/barrel/issues/1#issuecomment-450967055))
 - [ ] Create backend specific builders to expose database-specific features
   - [ ] Move all builders that are only available for certain backends to these backends
   - [ ] Document common builders as well as how to use db-specific builders
